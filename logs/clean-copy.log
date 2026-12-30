@@ -1,0 +1,41 @@
+PASS flag_all_or_nothing_value got=65536 want=65536
+PASS flag_only_one_value got=131072 want=131072
+PASS flag_until_failure_value got=262144 want=262144
+PASS flag_independent_value got=524288 want=524288
+PASS flag_inner_value got=1073741824 want=1073741824
+PASS mode_none_invalid got=False want=False
+PASS mode_single_ok got=True want=True
+PASS mode_two_invalid got=False want=False
+PASS mode_all_four_invalid got=False want=False
+PASS mode_with_inner_still_single got=True want=True
+PASS count_zero_invalid got=False want=False
+PASS count_one_invalid got=False want=False
+PASS count_two_ok got=True want=True
+PASS count_eight_ok got=True want=True
+PASS count_nine_invalid got=False want=False
+PASS inner_ok_basic got=True want=True
+PASS inner_fee_nonzero_invalid got=False want=False
+PASS inner_seq_and_ticket_invalid got=False want=False
+PASS inner_ticket_only_ok got=True want=True
+PASS inner_missing_flag_invalid got=False want=False
+PASS inner_sig_fields_invalid got=False want=False
+PASS inner_nested_batch_invalid got=False want=False
+PASS dup_none got=False want=False
+PASS dup_detected got=True want=True
+PASS dup_adjacent got=True want=True
+PASS apply_all_or_nothing_all_ok got=[0, 1, 2] want=[0, 1, 2]
+PASS apply_all_or_nothing_one_fail got=[] want=[]
+PASS apply_only_one_first_ok got=[0] want=[0]
+PASS apply_only_one_second_ok got=[1] want=[1]
+PASS apply_only_one_none_ok got=[] want=[]
+PASS apply_until_failure_prefix got=[0, 1] want=[0, 1]
+PASS apply_until_failure_first_fail got=[] want=[]
+PASS apply_independent_mixed got=[0, 2] want=[0, 2]
+PASS apply_independent_none got=[] want=[]
+PASS seq_dup_all_or_nothing_allowed got=True want=True
+PASS seq_dup_until_failure_allowed got=True want=True
+PASS seq_dup_only_one_not_allowed got=False want=False
+PASS seq_dup_independent_not_allowed got=False want=False
+cases=38 passed=38 failed=0
+results_sha256=09277b4bbe359654f394c2cebd7b6bde388a1f854a66232a2760028ae25d5aad
+HARNESS OK
